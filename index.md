@@ -58,7 +58,7 @@ Toggle classes on `.stage`: `.is-intro` (hover the mascot) and `.is-video` (clic
 | `home.png` | `home button` | 60x54 |
 | `play.png` / `pause.png` / `replay.png` | big centre button states | 104x105 |
 
-Videos: `video.mp4` (assumed English), `videohi.mp4` (assumed Hindi).
+Videos: `video.webm` (assumed English), `videohi.webm` (assumed Hindi).
 
 Missing: a Gujarati video, a Gujarati video (poster is now `thumbnail.png`).
 Glows are CSS (blurred shapes, normal blend), not images — the Figma ones were SVG.
@@ -205,7 +205,7 @@ Vertical % are measured from y=0 over 1080.
    blue `#4e9ebf` capsule. `project.md` says never touch it, so it is unchanged. Say if it should be restyled.
 3. **Hindi / Gujarati copy** — "TRUE LEGENDS" and "Click" only exist in English; hi/gu spans carry the English text
    until supplied. 
-4. **Videos** — `video.mp4` = English and `videohi.mp4` = Hindi is assumed. No Gujarati video: English is reused.
+4. **Videos** — `video.webm` = English and `videohi.webm` = Hindi is assumed. No Gujarati video: English is reused.
    Both files are 365–407 MB, so `preload="metadata"` only.
 5. **Hover behaviour** — Figma has no prototype data for 907; hover → intro, click → video is built from the request.
    On touch, a tap on the mascot opens the intro.

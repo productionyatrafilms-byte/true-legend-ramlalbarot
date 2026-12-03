@@ -8,9 +8,9 @@ $(function () {
     var frame = $(".video-frame")[0];
 
     var videoSources = {
-        English: "./assets/videos/video.mp4",
-        Hindi: "./assets/videos/videohi.mp4",
-        Gujrati: "./assets/videos/videohi.mp4"
+        English: "./assets/videos/video.webm",
+        Hindi: "./assets/videos/videohi.webm",
+        Gujrati: "./assets/videos/videohi.webm"
     };
 
     var sounds = {
